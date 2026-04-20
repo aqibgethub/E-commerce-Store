@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | My Store</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+  <h1>Contact Us</h1>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="index.html#shop">Shop</a>
+    <a href="cart.html">Cart</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+</header>
+<section class="contact-section">
+    <h2 class="section-title">Get in Touch</h2>
+    <form id="contactForm">
+<input type="text" placeholder="Your Name" required>
+<input type="email" placeholder="Your Email" required>
+<textarea placeholder="Your Message" required></textarea>
+<button type="submit" class="send-btn">Send Message</button>
+</form>
+<!-- WhatsApp Button -->
+  <a href="https://wa.me/923313735172" target="_blank" class="whatsapp-btn">
+    💬 Chat on WhatsApp
+  </a>
+</section>
+<script>
+    document.getElementById("contactForm").addEventListener("submit", function(e) {
+  e.preventDefault();
+
+  alert("Message sent successfully!");
+
+  this.reset();
+});
+</script>
+</body>
+</html>
